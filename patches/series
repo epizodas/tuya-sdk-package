@@ -1,5 +1,1 @@
-0001-tuya-enable-shared-libs.patch
-0002-tuya-middleware-shared-lib.patch
-0003-tuya-platform-shared-lib.patch
-0004-tuya-src-shared-lib.patch
-0005-tuya-utils-shared-lib.patch
+0001-tuya-enable-dynamic-libs.patch
